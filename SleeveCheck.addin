@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>BIMFinity</Name>
+    <Assembly>BIMFinity\SleeveCheck.dll</Assembly>
+    <FullClassName>SleeveCheck.App</FullClassName>
+    <ClientId>7b3f2c1e-5a94-4d0b-9c6e-2f81a4d7e935</ClientId>
+    <VendorId>MAHM</VendorId>
+  </AddIn>
+</RevitAddIns>
